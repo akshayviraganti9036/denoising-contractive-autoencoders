@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated experiment artifacts
+models/
+outputs/
+experiment_results.json
+
+# IDE
+.vscode/
+.idea/
